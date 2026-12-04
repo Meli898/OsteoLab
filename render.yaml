@@ -12,6 +12,6 @@ services:
       - key: DEBUG
         value: "False"
       - key: ALLOWED_HOSTS
-        sync: false
+        value: osteolab.onrender.com
       - key: DATABASE_URL
         sync: false

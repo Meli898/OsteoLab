@@ -66,7 +66,7 @@ Todas las rutas autenticadas requieren el header `Authorization: Bearer <access>
 ## Despliegue en Render
 1. Sube el repo a GitHub (incluye la carpeta `huesos/migrations` y `render.yaml`).
 2. En Render, selecciona **New > Blueprint** y conecta este repositorio en la rama `main`.
-3. Al sincronizar el Blueprint, completa `ALLOWED_HOSTS` con el dominio asignado por Render (sin `https://`) y `DATABASE_URL` con la *Internal Database URL* de una base PostgreSQL.
+3. Al sincronizar el Blueprint, completa `DATABASE_URL` con la *Internal Database URL* de una base PostgreSQL. `ALLOWED_HOSTS` ya está configurado para `osteolab.onrender.com`; si usas un dominio personalizado, actualízalo en `render.yaml` (sin `https://`).
 4. El Blueprint genera `DJANGO_SECRET_KEY`, configura `DEBUG=False`, instala dependencias, ejecuta las migraciones y carga el catálogo.
 5. Crea un superusuario desde la shell de Render: `python manage.py createsuperuser`.
 
